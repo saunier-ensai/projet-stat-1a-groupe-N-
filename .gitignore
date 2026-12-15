@@ -53,3 +53,15 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+
+
+input/
+loto.csv
+loto_201911.zip
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+renv/cache/
